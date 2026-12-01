@@ -378,6 +378,11 @@ footer .links a{color:rgba(255,255,255,.75)}
 }
 .chip.jq.q1{background:#e3f4e8;color:#1b7a3a;font-weight:600}.chip.jq.q2{background:#e6eefb;color:#0a4a94;font-weight:600}.chip.jtop{background:#fff3d1;color:#8a5a00;font-weight:700}
 .jnote{font-size:12.5px;color:var(--ink3);margin:0 0 10px}
+.hero{background:#fff}.hero .poster.shipimg{left:auto;right:0;width:64%;object-position:50% 78%}
+.hero .ov.ovc{background:linear-gradient(90deg,#fff 0%,#fff 34%,rgba(255,255,255,.7) 40%,rgba(255,255,255,0) 50%)}
+#cfpHero .hcfp{top:36px;transform:none}#cfpHero .hcfp:hover{transform:translateY(-3px)}
+@media (max-width:1000px){.hero .poster.shipimg{width:100%}.hero .ov.ovc{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 55%,rgba(255,255,255,.4) 100%)}}
+@media (max-width:820px){.hero .ov.ovc{background:linear-gradient(180deg,rgba(255,255,255,.9) 0%,rgba(255,255,255,.86) 70%,rgba(255,255,255,.55) 100%)}}
 </style>
 </head>
 <body>
@@ -394,9 +399,8 @@ footer .links a{color:rgba(255,255,255,.75)}
 <!-- HOME -->
 <section class="view" id="view-home">
   <div class="hero">
-    <img class="poster" src="themes/01.jpg" alt="">
-    <video autoplay muted loop playsinline poster="themes/01.jpg"><source src="video/hero.mp4" type="video/mp4"></video>
-    <div class="ov"></div><div class="grid"></div><div class="arc"></div>
+    <img class="poster shipimg" src="campus.jpg" alt="Training ship Segero at Mokpo National Maritime University">
+    <div class="ov ovc"></div><div class="grid"></div><div class="arc"></div>
     <div class="wrap">
       <div class="eyebrow">Mokpo National Maritime University</div>
       <h1 style="margin-top:14px">Human-Marine <em>Autonomy</em> Interaction Research Group</h1>
@@ -443,7 +447,7 @@ footer .links a{color:rgba(255,255,255,.75)}
 
 <!-- ABOUT -->
 <section class="view" id="view-about">
-  <div class="page-hero"><img src="campus.jpg" alt="Mokpo National Maritime University campus and training ship"><div class="ov"></div>
+  <div class="page-hero"><video autoplay muted loop playsinline poster="themes/01.jpg"><source src="video/hero.mp4" type="video/mp4"></video><div class="ov"></div>
     <div class="txt"><div class="wrap"><div class="eyebrow">About us</div><h1 class="h1">About the Group</h1></div></div></div>
   <div class="wrap sec" style="padding-top:44px">
     <div class="goal"><div class="k">Goal</div><p>To build a human-centred human–machine marine research environment by developing algorithms that learn the experiential knowledge of navigators and VTS operators.</p></div>
